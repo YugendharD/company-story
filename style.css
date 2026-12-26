@@ -1,0 +1,25 @@
+:root{--ink:#1d2433;--soft:#5a6477;--line:#d9dde6;--paper:#fff;--brand:#6b3fa0;--good:#18734a;--bad:#b3362c;--warn:#fff4d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:760px;margin:auto;padding:24px 18px 60px}
+h1{font:700 clamp(1.7rem,6vw,2.6rem)/1.2 Georgia,serif;margin:8px 0 16px}
+h2{font:700 1.4rem Georgia,serif;margin:44px 0 12px}
+.company{color:var(--brand);font-weight:600;margin:0}
+.warn{display:block;background:var(--warn);padding:10px 14px;border-radius:6px;color:var(--ink)}
+.numbers{display:flex;flex-wrap:wrap;gap:16px 40px;margin:24px 0;padding:0}
+.numbers div{display:flex;flex-direction:column-reverse}
+.numbers dd{margin:0;font-size:1.8rem;font-weight:700}
+.numbers dt{color:var(--soft);font-size:.9rem}
+.row{display:grid;grid-template-columns:5em 1fr 7.5em;gap:10px;align-items:center;margin:6px 0;font-size:.9rem}
+.track{background:#f0f1f5;height:18px}
+.bar{display:block;height:100%;background:var(--brand)}
+.profit .bar{background:var(--good)}
+.row .bar.loss{background:var(--bad)}
+.row span:last-child{text-align:right}
+.timeline{border-left:2px solid var(--line);padding-left:18px}
+.timeline h3{margin:18px 0 4px;font-size:1.05rem}
+.timeline ul,.issues{padding-left:20px;margin:0}
+.issues li{margin-bottom:14px}
+.load{border-top:1px solid var(--line);margin-top:48px}
+input{max-width:100%}
+#error{background:#fdecea;color:var(--bad);padding:12px;border-radius:6px}
