@@ -8,10 +8,24 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="hero">
+  <div>
+    <p class="tag">Company filings, made simple</p>
+    <h1>Understand a company in one minute</h1>
+    <p>See how it grew, what it earned, what changed, and which records need a closer look.</p>
+    <a class="button" href="#story">See the story</a>
+    <a class="button outline" href="#load">Try another file</a>
+    <ul class="points">
+      <li>Revenue and profit</li>
+      <li>Year-by-year timeline</li>
+      <li>Data problems flagged</li>
+    </ul>
+  </div>
+</header>
 <main>
   <div id="error" role="alert" hidden></div>
   <div id="story"><p>Loading the filings…</p></div>
-  <section class="load">
+  <section class="load" id="load">
     <h2>Try another company</h2>
     <p>Choose a filings file in the same JSON format.</p>
     <input type="file" id="file" accept=".json" aria-label="Choose a filings file">
